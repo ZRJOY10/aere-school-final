@@ -3,3 +3,8 @@ node_modules
 # next Files
 .next
 
+# env files
+.env*
+!.env.example
+# local admin uploads (production uploads go to Vercel Blob)
+public/uploads

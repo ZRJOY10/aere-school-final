@@ -1,58 +1,39 @@
 "use client"
 
-import videosData from "@/data/videos.json";
 import { useState } from "react";
+import type { Video } from "@/lib/content/schemas";
 
 interface WelcomeVideoSectionProps {
-  videoUrl?: string;
-  posterUrl?: string;
+  videos: Video[];
+  title: string;
+  text: string;
 }
-
-
-
-// Default videoUrl can be changed as needed
-const DEFAULT_VIDEO_URL = "https://youtube.com/watch?v=dQw4w9WgXcQ";
-const DEFAULT_POSTER_URL = "/images/School/birdsEyeCampus.jpg";
 
 function isYouTubeUrl(url: string) {
   return /^(https?:\/\/)?(www\.)?(youtube\.com|youtu\.be)\//.test(url);
 }
 
-export default function WelcomeVideoSection({
-  videoUrl = DEFAULT_VIDEO_URL,
-  posterUrl = DEFAULT_POSTER_URL,
-}: WelcomeVideoSectionProps) {
-    const videos = videosData.videos.slice(0, 5);
-    const DEFAULT_VIDEO = {
-      id: 0,
-      title: "Welcome to  Atomic Energy Research Establishment School & College",
-      date: "",
-      thumbnail: "/images/School/birdsEyeCampus.jpg",
-      videoUrl: "https://youtube.com/watch?v=dQw4w9WgXcQ",
-      duration: "",
-      description: "Watch our welcome video to get a glimpse of our vibrant campus, dedicated faculty, and the spirit of excellence that defines our institution."
-    };
+function getEmbedUrl(url: string) {
+  if (url.includes("embed/")) return url;
+  const id = url.match(/(?:v=|youtu\.be\/|shorts\/)([\w-]{11})/)?.[1];
+  return id ? `https://www.youtube.com/embed/${id}` : url;
+}
+
+export default function WelcomeVideoSection({ videos: allVideos, title, text }: WelcomeVideoSectionProps) {
+    const videos = allVideos.slice(0, 5);
     const [selected, setSelected] = useState(0);
-    const selectedVideo = videos.length > 0 ? videos[selected] : DEFAULT_VIDEO;
-
-    function isYouTubeUrl(url: string) {
-      return /^(https?:\/\/)?(www\.)?(youtube\.com|youtu\.be)\//.test(url);
-    }
-
-    function getEmbedUrl(url: string) {
-      if (url.includes("embed/")) return url;
-      return url.replace("watch?v=", "embed/");
-    }
+    const selectedVideo = videos[selected];
 
     return (
       <section className="bg-white py-8 md:py-12 border-b border-gray-100">
         <div className="container mx-auto px-4 md:px-8">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-green-700 mb-3 text-center">
-            Welcome to  Atomic Energy Research Establishment School & College
+            {title}
           </h2>
           <p className="text-gray-600 text-base md:text-lg mb-6 text-center max-w-2xl mx-auto">
-            Watch our welcome video to get a glimpse of our vibrant campus, dedicated faculty, and the spirit of excellence that defines our institution.
+            {text}
           </p>
+          {selectedVideo && (
           <div className="flex flex-col-reverse lg:flex-row gap-6 md:gap-8 items-stretch">
             {/* Video List: horizontal scroll on mobile, vertical on desktop, compact card style on mobile */}
             <div className="w-full lg:w-1/3 flex flex-row lg:flex-col gap-3 md:gap-4 overflow-x-auto lg:overflow-x-visible pb-2 lg:pb-0">
@@ -65,7 +46,6 @@ export default function WelcomeVideoSection({
                       ? "ring-2 ring-green-600 border-green-600 bg-green-50 shadow-md"
                       : "border-gray-200 hover:bg-green-50"
                   }`}
-                  style={{}}
                 >
                   <img
                     src={video.thumbnail}
@@ -95,10 +75,10 @@ export default function WelcomeVideoSection({
                   />
                 ) : (
                   <video
+                    key={selectedVideo.videoUrl}
                     className="w-full h-full object-cover"
                     controls
                     poster={selectedVideo.thumbnail}
-                    autoPlay
                   >
                     <source src={selectedVideo.videoUrl} type="video/mp4" />
                     Your browser does not support the video tag.
@@ -112,6 +92,7 @@ export default function WelcomeVideoSection({
               </div>
             </div>
           </div>
+          )}
         </div>
       </section>
     );

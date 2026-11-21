@@ -14,83 +14,14 @@ import {
     type CarouselApi,
 } from "@/components/ui/carousel"
 
-import eventData from "@/data/event.json"
+import type { Event, Site } from "@/lib/content/schemas"
 
-interface Event {
-    id: number
-    title: string
-    image: string
-    startDate: string
-    endDate: string
-    excerpt: string
-    venue?: string
-}
 
-const events: Event[] = eventData.events.slice(-7);
+export default function EventsNavigationSection({ events: allEvents, site }: { events: Event[]; site: Site }) {
+    const events = allEvents.slice(-7)
+    const leftNavigation = site.quickLinksLeft
+    const rightNavigation = site.quickLinksRight
 
-// const events: Event[] = [
-//     {
-//         id: "1",
-//         title: "RYRC এর RCRC Basic & First Aid...",
-//         image: "/annual-science-fair.jpg",
-//         startDate: "21.03.2023",
-//         endDate: "23.03.2023",
-//         excerpt:
-//             "আজ ২১ মার্চ ২০২৩ রোজ মঙ্গলবার Remians' Youth Red Crescent-RYRC এর ক্লাব সেকশনের সদস্যদের গঠনের মূল উদ্দেশ্য 'RCRC Basic & First Aid...",
-//         venue: "DRMC Auditorium",
-//     },
-//     {
-//         id: "2",
-//         title: "জাতীয় শিক্ষাক্রম - ২০২২ বিষয়ক...",
-//         image: "/cultural-program.jpg",
-//         startDate: "04.03.2023",
-//         endDate: "04.03.2023",
-//         excerpt:
-//             "নতুন কারিকুলাম সম্পর্কিত ইন্ডাস্ট্রি প্রশিক্ষণ কর্মশালার মূল উদ্দেশ্য হলো: --- নতুন কারিকুলাম প্রশিক্ষকদের মাধ্যমে প্রশিক্ষণপ্রাপ্ত...",
-//     },
-//     {
-//         id: "3",
-//         title: "Workshop on US College Application.",
-//         image: "/sports-day-celebration.jpg",
-//         startDate: "23.08.2025",
-//         endDate: "23.08.2025",
-//         excerpt:
-//             "Venue: DRMC Auditorium Time: 23nd August 10:30am",
-//     },
-//     {
-//         id: "4",
-//         title: "Annual Science Fair 2025",
-//         image: "/debate-competition.png",
-//         startDate: "15.01.2025",
-//         endDate: "17.01.2025",
-//         excerpt:
-//             "Students presented groundbreaking projects in physics, chemistry, and biology at the annual science fair.",
-//     },
-// ]
-
-const leftNavigation = [
-    { label: "ALL NOTICE", href: "/notices" },
-    { label: "PHOTO GALLERY", href: "/gallery/photos" },
-    { label: "VIDEO GALLERY", href: "/gallery/videos" },
-    { label: "GOVERNING BODY", href: "/about/governing-body" },
-    { label: "FACULTY MEMBERS", href: "/about/faculty" },
-    { label: "EX PRINCIPALS", href: "/about/ex-principals" },
-    { label: "RECORDED LECTURE", href: "/resources/lectures" },
-    { label: "COLLEGE RESULT", href: "/results" },
-]
-
-const rightNavigation = [
-    { label: "ACADEMIC CALENDAR", href: "/academic/calendar" },
-    { label: "LIBRARY", href: "/facilities/library" },
-    { label: "SYLLABUS", href: "/academic/syllabus" },
-    { label: "HOUSES", href: "/student-life/houses" },
-    { label: "ACHIEVEMENTS", href: "/achievements" },
-    { label: "RULES & REGULATION", href: "/about/rules" },
-    { label: "JOBS & VACANCIES", href: "/careers" },
-    { label: "CONTACT US", href: "/contact" },
-]
-
-export default function EventsNavigationSection() {
     const [api, setApi] = useState<CarouselApi>()
 
     useEffect(() => {

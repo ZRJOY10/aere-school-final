@@ -1,9 +1,11 @@
 import Link from "next/link"
 import { ArrowLeft, Video } from "lucide-react"
 import VideoGrid from "@/components/gallery/video-grid"
-import videosData from "@/data/videos.json"
+import { getContent, visible } from "@/lib/content/store"
 
-export default function VideosPage() {
+export default async function VideosPage() {
+  const videos = visible((await getContent("videos")).videos)
+
   return (
     <main className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
       {/* Header Section */}
@@ -32,14 +34,14 @@ export default function VideosPage() {
           </div>
           
           <div className="mt-4 md:mt-6 text-xs md:text-sm text-white/80 text-center sm:text-left">
-            {videosData.videos.length} Videos Available
+            {videos.length} Videos Available
           </div>
         </div>
       </div>
 
       {/* Gallery Grid */}
       <div className="container mx-auto px-4 py-8 md:py-12">
-        <VideoGrid videos={videosData.videos} />
+        <VideoGrid videos={videos} />
       </div>
     </main>
   )

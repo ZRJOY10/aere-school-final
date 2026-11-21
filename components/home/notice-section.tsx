@@ -6,16 +6,7 @@ import { Card } from "@/components/ui/card"
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { Calendar, ArrowRight, Download } from "lucide-react"
-import noticesData from "@/data/notices.json"
-
-interface Notice {
-  id: number
-  date: string
-  title: string
-  description: string
-  details?: string
-  image?: string
-}
+import type { Notice } from "@/lib/content/schemas"
 
 const formatDate = (date: string) =>
   new Date(date).toLocaleDateString("en-US", { month: "short", day: "2-digit", year: "numeric" })
@@ -23,12 +14,10 @@ const formatDate = (date: string) =>
 const getFileName = (notice: Notice) =>
   `${notice.title.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}${notice.image?.slice(notice.image.lastIndexOf(".")) ?? ""}`
 
-export default function NoticeSection() {
+export default function NoticeSection({ notices }: { notices: Notice[] }) {
   const [selectedNotice, setSelectedNotice] = useState<Notice | null>(null)
   const [modalOpen, setModalOpen] = useState(false)
   const [showAll, setShowAll] = useState(false)
-
-  const notices: Notice[] = noticesData.notices
 
   const displayedNotices = showAll ? notices : notices.slice(0, 6)
 
@@ -44,7 +33,7 @@ export default function NoticeSection() {
           <div className="text-sm font-semibold text-green-600 uppercase tracking-wide mb-2">Latest Updates</div>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 md:mb-4">Notice Board</h2>
           <p className="text-gray-600 text-base md:text-lg">
-            Latest updates and announcements from  Atomic Energy Research Establishment School and College
+            Latest updates and announcements from Atomic Energy Research Establishment School and College
           </p>
         </div>
 

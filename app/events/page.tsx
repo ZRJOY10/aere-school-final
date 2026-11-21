@@ -5,10 +5,10 @@ import Link from "next/link"
 import Header from "@/components/shared/header"
 import Footer from "@/components/shared/footer"
 
-import eventData from "@/data/event.json"
+import { getContent, visible } from "@/lib/content/store"
 
-export default function EventsPage() {
-  const allNews = eventData.events;
+export default async function EventsPage() {
+  const allNews = visible((await getContent("events")).events);
 
   return (
     <div className="min-h-screen bg-background">
@@ -30,14 +30,14 @@ export default function EventsPage() {
             <div className="text-sm font-semibold text-green-600 uppercase tracking-wide mb-2">All Updates</div>
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3 md:mb-4">News & Events</h1>
             <p className="text-gray-600 text-base md:text-lg max-w-2xl mx-auto">
-              Explore all the latest news and events from  Atomic Energy Research Establishment School and College
+              Explore all the latest news and events from Atomic Energy Research Establishment School and College
             </p>
           </div>
 
           {/* Grid layout for all events */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8">
-            {allNews.map((item, idx) => (
-              <Card key={idx} className="overflow-hidden hover:shadow-lg transition-shadow border-gray-200">
+            {allNews.map((item) => (
+              <Card key={item.id} className="overflow-hidden hover:shadow-lg transition-shadow border-gray-200">
                 <div
                   className="h-36 sm:h-40 md:h-48 bg-gray-200"
                   style={{

@@ -2,10 +2,10 @@
 
 import Link from "next/link"
 import Marquee from "react-fast-marquee"
-import noticesData from "@/data/notices.json"
+import type { Notice } from "@/lib/content/schemas"
 
-export default function NoticeMarquee() {
-  if (noticesData.notices.length === 0) return null
+export default function NoticeMarquee({ notices }: { notices: Notice[] }) {
+  if (notices.length === 0) return null
 
   return (
     <div className="bg-yellow-50 border-b border-yellow-200 py-1.5 sm:py-2 overflow-hidden">
@@ -14,7 +14,7 @@ export default function NoticeMarquee() {
           NOTICE
         </span>
         <Marquee pauseOnHover={true} speed={50} gradient={false} className="flex-1">
-          {noticesData.notices.map((notice) => (
+          {notices.map((notice) => (
             <Link
               key={notice.id}
               href="#notices"

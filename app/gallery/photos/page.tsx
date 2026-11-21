@@ -1,49 +1,14 @@
-import fs from "fs"
-import path from "path"
 import Link from "next/link"
 import { ArrowLeft, Camera, Images, ScanSearch, Sparkles } from "lucide-react"
 import Header from "@/components/shared/header"
 import Footer from "@/components/shared/footer"
 import PhotoGrid from "@/components/gallery/photo-grid"
+import { getContent, visible } from "@/lib/content/store"
 
-type GalleryPhoto = {
-  id: number
-  title: string
-  image: string
-  description: string
-}
 
-function buildGalleryPhotos(): GalleryPhoto[] {
-  const galleryDirectory = path.join(process.cwd(), "public", "photo gallery")
-  const supportedImageExtensions = new Set([".jpg", ".jpeg", ".png", ".webp", ".avif"])
+export default async function PhotosPage() {
+  const galleryPhotos = visible((await getContent("gallery")).photos)
 
-  const files = fs
-    .readdirSync(galleryDirectory)
-    .filter((fileName) => supportedImageExtensions.has(path.extname(fileName).toLowerCase()))
-    .sort((firstFile, secondFile) => {
-      const firstMatch = firstFile.match(/\((\d+)\)/)
-      const secondMatch = secondFile.match(/\((\d+)\)/)
-      const firstValue = firstMatch ? Number(firstMatch[1]) : Number.POSITIVE_INFINITY
-      const secondValue = secondMatch ? Number(secondMatch[1]) : Number.POSITIVE_INFINITY
-
-      if (firstValue !== secondValue) {
-        return firstValue - secondValue
-      }
-
-      return firstFile.localeCompare(secondFile)
-    })
-
-  return files.map((fileName, index) => ({
-    id: index + 1,
-    title: `${fileName.split('.')[0]} ${String(index + 1).padStart(2, "0")}`,
-    image: encodeURI(`/photo gallery/${fileName}`),
-    description: `Photo ${index + 1} from the school photo gallery.`,
-  }))
-}
-
-const galleryPhotos = buildGalleryPhotos()
-
-export default function PhotosPage() {
   return (
     <main className="min-h-screen bg-[radial-gradient(circle_at_top_left,rgba(34,197,94,0.12),transparent_28%),radial-gradient(circle_at_top_right,rgba(250,204,21,0.14),transparent_24%),linear-gradient(to_bottom,#f7fbf7,#ffffff_42%)]">
       <Header />

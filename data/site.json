@@ -1,0 +1,206 @@
+{
+  "instituteName": "Atomic Energy Research Establishment School and College",
+  "shortName": "Atomic Energy Research Establishment",
+  "eiin": "108406",
+  "logo": "/images/image.png",
+  "metaTitle": "Atomic Energy Research Establishment School & College | Quality Education in Savar, Dhaka",
+  "metaDescription": "Welcome to Atomic Energy Research Establishment School and College - Established 1992. Excellence in Science-focused education with modern facilities. Located in Ashulia, Savar, Dhaka.",
+  "address": "Ganakbari, Ashulia, Savar, Dhaka-1349",
+  "phones": "+8801309108406, +8801716683688",
+  "email": "aeresc108406@gmail.com",
+  "facebook": "https://facebook.com",
+  "twitter": "",
+  "instagram": "",
+  "youtube": "",
+  "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7291.886300616788!2d90.2793208345238!3d23.962450352952278!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755e7e7aac4bcfb%3A0x14aac02fd9af97bb!2s Atomic Energy Research Establishment%20School%20and%20College!5e0!3m2!1sen!2sbd!4v1769696879427!5m2!1sen!2sbd",
+  "welcomeTitle": "Welcome to Atomic Energy Research Establishment School & College",
+  "welcomeText": "Watch our welcome video to get a glimpse of our vibrant campus, dedicated faculty, and the spirit of excellence that defines our institution.",
+  "topButtons": [
+    {
+      "id": "xi-admission",
+      "label": "XI Admission",
+      "href": "/admission/xi",
+      "variant": "default"
+    },
+    {
+      "id": "apply-now",
+      "label": "Apply Now",
+      "href": "/apply",
+      "variant": "destructive"
+    },
+    {
+      "id": "login",
+      "label": "Login",
+      "href": "https://www.eximusedu.com/login/aere",
+      "variant": "outline"
+    }
+  ],
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "id": "admission",
+      "label": "Admission",
+      "href": "/admission"
+    },
+    {
+      "id": "academic",
+      "label": "Academic",
+      "href": "/academic"
+    },
+    {
+      "id": "administration",
+      "label": "Administration",
+      "href": "/administration"
+    }
+  ],
+  "quickLinksLeft": [
+    {
+      "label": "ALL NOTICE",
+      "href": "/notices"
+    },
+    {
+      "label": "PHOTO GALLERY",
+      "href": "/gallery/photos"
+    },
+    {
+      "label": "VIDEO GALLERY",
+      "href": "/gallery/videos"
+    },
+    {
+      "label": "GOVERNING BODY",
+      "href": "/about/governing-body"
+    },
+    {
+      "label": "FACULTY MEMBERS",
+      "href": "/about/faculty"
+    },
+    {
+      "label": "EX PRINCIPALS",
+      "href": "/about/ex-principals"
+    },
+    {
+      "label": "RECORDED LECTURE",
+      "href": "/resources/lectures"
+    },
+    {
+      "label": "COLLEGE RESULT",
+      "href": "/results"
+    }
+  ],
+  "quickLinksRight": [
+    {
+      "label": "ACADEMIC CALENDAR",
+      "href": "/academic/calendar"
+    },
+    {
+      "label": "LIBRARY",
+      "href": "/facilities/library"
+    },
+    {
+      "label": "SYLLABUS",
+      "href": "/academic/syllabus"
+    },
+    {
+      "label": "HOUSES",
+      "href": "/student-life/houses"
+    },
+    {
+      "label": "ACHIEVEMENTS",
+      "href": "/achievements"
+    },
+    {
+      "label": "RULES & REGULATION",
+      "href": "/about/rules"
+    },
+    {
+      "label": "JOBS & VACANCIES",
+      "href": "/careers"
+    },
+    {
+      "label": "CONTACT US",
+      "href": "/contact"
+    }
+  ],
+  "importantLinks": [
+    {
+      "label": "জাতীয় শিক্ষাক্রম",
+      "href": "/curriculum"
+    },
+    {
+      "label": "শিক্ষা মন্ত্রণালয়",
+      "href": "https://moedu.gov.bd"
+    },
+    {
+      "label": "মাধ্যমিক ও উচ্চমাধ্যমিক অধিদপ্তর",
+      "href": "https://dshe.gov.bd"
+    },
+    {
+      "label": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড",
+      "href": "https://nctb.gov.bd"
+    },
+    {
+      "label": "মাধ্যমিক শিক্ষা অধিদপ্তর",
+      "href": "https://dshe.gov.bd"
+    }
+  ],
+  "footerQuickLinks": [
+    {
+      "label": "About Us",
+      "href": "#"
+    },
+    {
+      "label": "Programs",
+      "href": "#"
+    },
+    {
+      "label": "Admissions",
+      "href": "#"
+    },
+    {
+      "label": "News",
+      "href": "#"
+    }
+  ],
+  "footerResourceLinks": [
+    {
+      "label": "Student Portal",
+      "href": "#"
+    },
+    {
+      "label": "Library",
+      "href": "#"
+    },
+    {
+      "label": "Downloads",
+      "href": "#"
+    },
+    {
+      "label": "FAQ",
+      "href": "#"
+    }
+  ],
+  "footerBottomLinks": [
+    {
+      "label": "Privacy Policy",
+      "href": "#"
+    },
+    {
+      "label": "Terms of Service",
+      "href": "#"
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "#"
+    }
+  ],
+  "copyright": "© 2025 Atomic Energy Research Establishment School and College. All rights reserved."
+}

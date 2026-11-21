@@ -6,14 +6,14 @@ import { Button } from "@/components/ui/button"
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from "@/components/ui/carousel"
-import heroData from "@/data/hero.json"
+import type { Hero } from "@/lib/content/schemas"
 
-export default function HeroSection() {
+export default function HeroSection({ hero }: { hero: Hero }) {
   const [chairmanModalOpen, setChairmanModalOpen] = useState(false)
   const [principalModalOpen, setPrincipalModalOpen] = useState(false)
   const [api, setApi] = useState<CarouselApi>()
 
-  const { chairman, principal, carouselImages } = heroData
+  const { chairman, principal, carouselImages } = hero
 
   useEffect(() => {
     if (!api) {
@@ -74,7 +74,7 @@ export default function HeroSection() {
                           alt={image.alt}
                           fill
                           className="object-cover"
-                          priority={image.id === 1}
+                          priority={image.id === carouselImages[0]?.id}
                         />
                         <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4 md:p-6">
                           <h2 className="text-white text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold">{image.caption}</h2>

@@ -10,18 +10,28 @@ import AchievementsSection from "@/components/home/achievements-section"
 import ContactSection from "@/components/home/contact-section"
 import TeachersSection from "@/components/home/teachers-section"
 import Footer from "@/components/shared/footer"
+import { getContent, visible } from "@/lib/content/store"
 
-export default function Home() {
+export default async function Home() {
+  const [site, hero, notices, events, videos] = await Promise.all([
+    getContent("site"),
+    getContent("hero"),
+    getContent("notices"),
+    getContent("events"),
+    getContent("videos"),
+  ])
+  const visibleNotices = visible(notices.notices)
+
   return (
     <div className="min-h-screen bg-background">
       <Header />
-      <NoticeMarquee />
-      <HeroSection />
-      <WelcomeVideoSection />      
+      <NoticeMarquee notices={visibleNotices} />
+      <HeroSection hero={hero} />
+      <WelcomeVideoSection videos={visible(videos.videos)} title={site.welcomeTitle} text={site.welcomeText} />      
       {/* <TeachersSection /> */}
-      <EventsNavigationSection />
+      <EventsNavigationSection events={visible(events.events)} site={site} />
       <GallerySection />
-      <NoticeSection />
+      <NoticeSection notices={visibleNotices} />
       {/* <NewsSection /> */}
       {/* <AchievementsSection /> */}
       <ContactSection />
