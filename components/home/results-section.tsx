@@ -44,18 +44,19 @@ export default function ResultsSection({ results }: { results: Results }) {
           ))}
         </div>
 
-        <div className="mx-auto max-w-3xl rounded-xl border border-gray-200 bg-gray-50 p-2 sm:p-4 shadow-sm">
-          <a href={current.image} target="_blank" rel="noopener noreferrer" title="Open full size" className="block cursor-zoom-in">
+        <div className="mx-auto max-w-md rounded-xl border border-gray-200 bg-gray-50 p-3 sm:p-4 shadow-sm">
+          <a href={current.image} target="_blank" rel="noopener noreferrer" title="Open full size" className="block w-40 mx-auto cursor-zoom-in group">
             <Image
               key={current.image}
               src={current.image}
               alt={`${results.title}: ${current.title}`}
               width={1240}
               height={1755}
-              sizes="(max-width: 768px) 100vw, 768px"
-              className="w-full h-auto rounded-md bg-white"
+              sizes="160px"
+              className="w-full h-auto rounded-md bg-white border border-gray-200 shadow-sm transition-transform group-hover:scale-105"
             />
           </a>
+          <p className="text-center text-xs text-gray-500 mt-2">Click the image to view it full size</p>
           <div className="flex flex-col sm:flex-row gap-2 justify-center mt-4">
             <a
               href={current.image}
