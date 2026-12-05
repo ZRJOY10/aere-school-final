@@ -12,7 +12,7 @@ import { uploadImage } from "@/lib/resize-image"
 export type FieldDef = {
   name: string
   label: string
-  type: "text" | "textarea" | "date" | "url" | "image" | "select" | "list"
+  type: "text" | "textarea" | "date" | "url" | "image" | "select" | "list" | "checkbox"
   help?: string
   placeholder?: string
   rows?: number
@@ -85,6 +85,13 @@ function FieldControl({ id, field, value, onChange }: { id: string; field: Field
             </option>
           ))}
         </select>
+      )
+    case "checkbox":
+      return (
+        <label className="flex items-center gap-2 text-sm text-gray-700 cursor-pointer w-fit">
+          <input id={id} type="checkbox" checked={Boolean(value)} onChange={(e) => onChange(e.target.checked)} className="h-4 w-4 accent-green-600" />
+          {field.placeholder ?? "Yes"}
+        </label>
       )
     case "image":
       return <ImageInput value={value ?? ""} folder={field.folder ?? "site"} onChange={onChange} />

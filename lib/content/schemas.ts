@@ -58,6 +58,13 @@ export const teacherSchema = z.object({
   hidden,
 })
 
+export const resultsSchema = z.object({
+  show: z.boolean().default(false),
+  title: str,
+  description: str,
+  items: z.array(z.object({ id, title: str, image: str })),
+})
+
 const person = z.object({ name: str, designation: str, image: str, excerpt: str, message: str })
 
 export const heroSchema = z.object({
@@ -92,6 +99,11 @@ export const siteSchema = z.object({
   footerResourceLinks: z.array(link),
   footerBottomLinks: z.array(link),
   copyright: str,
+  announcementShow: z.boolean().default(false),
+  announcementTitle: str,
+  announcementText: str,
+  announcementLinkLabel: str,
+  announcementLink: str,
 })
 
 // Each content key maps to one JSON document (one file in data/, one row in the database).
@@ -103,6 +115,7 @@ export const contentSchemas = {
   teachers: z.object({ teachers: z.array(teacherSchema) }),
   hero: heroSchema,
   site: siteSchema,
+  results: resultsSchema,
 }
 
 export type ContentKey = keyof typeof contentSchemas
@@ -115,6 +128,7 @@ export type Video = z.infer<typeof videoSchema>
 export type Teacher = z.infer<typeof teacherSchema>
 export type Hero = z.infer<typeof heroSchema>
 export type Site = z.infer<typeof siteSchema>
+export type Results = z.infer<typeof resultsSchema>
 
 export const contentKeys = Object.keys(contentSchemas) as ContentKey[]
 

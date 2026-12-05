@@ -17,6 +17,7 @@ const files: Record<ContentKey, string> = {
   teachers: "teachers.json",
   hero: "hero.json",
   site: "site.json",
+  results: "results.json",
 }
 
 const CACHE_TAG = "content"

@@ -8,7 +8,7 @@ import { blobToken } from "@/lib/env"
 // Images are resized in the browser before upload, so they stay well under Vercel's 4.5 MB request limit.
 const MAX_BYTES = 4 * 1024 * 1024
 const ALLOWED_TYPES = new Set(["image/jpeg", "image/png", "image/webp", "image/gif", "image/avif"])
-const FOLDERS = new Set(["notices", "events", "gallery", "videos", "teachers", "hero", "site"])
+const FOLDERS = new Set(["notices", "events", "gallery", "videos", "teachers", "hero", "site", "results"])
 
 function safeName(name: string) {
   const ext = path.extname(name).toLowerCase() || ".jpg"

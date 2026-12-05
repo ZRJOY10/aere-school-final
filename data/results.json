@@ -1,0 +1,42 @@
+{
+  "show": true,
+  "title": "Admission Test Result 2027",
+  "description": "Merit list of successful candidates (by form number) for Class III to IX. Selected candidates must complete admission between 6 and 8 December 2026. Admission from the waiting list will be on 9 December 2026.",
+  "items": [
+    {
+      "id": 1,
+      "title": "Class III",
+      "image": "/results/admission-2027/class-3.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Class IV",
+      "image": "/results/admission-2027/class-4.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Class V",
+      "image": "/results/admission-2027/class-5.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Class VI",
+      "image": "/results/admission-2027/class-6.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Class VII",
+      "image": "/results/admission-2027/class-7.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Class VIII",
+      "image": "/results/admission-2027/class-8.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Class IX",
+      "image": "/results/admission-2027/class-9.jpg"
+    }
+  ]
+}

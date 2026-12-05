@@ -1,206 +1,211 @@
 {
-  "instituteName": "Atomic Energy Research Establishment School and College",
-  "shortName": "Atomic Energy Research Establishment",
   "eiin": "108406",
   "logo": "/images/image.png",
-  "metaTitle": "Atomic Energy Research Establishment School & College | Quality Education in Savar, Dhaka",
-  "metaDescription": "Welcome to Atomic Energy Research Establishment School and College - Established 1992. Excellence in Science-focused education with modern facilities. Located in Ashulia, Savar, Dhaka.",
-  "address": "Ganakbari, Ashulia, Savar, Dhaka-1349",
-  "phones": "+8801309108406, +8801716683688",
   "email": "aeresc108406@gmail.com",
-  "facebook": "https://facebook.com",
+  "phones": "+8801309108406, +8801716683688",
+  "address": "Ganakbari, Ashulia, Savar, Dhaka-1349",
   "twitter": "",
-  "instagram": "",
   "youtube": "",
-  "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7291.886300616788!2d90.2793208345238!3d23.962450352952278!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755e7e7aac4bcfb%3A0x14aac02fd9af97bb!2s Atomic Energy Research Establishment%20School%20and%20College!5e0!3m2!1sen!2sbd!4v1769696879427!5m2!1sen!2sbd",
-  "welcomeTitle": "Welcome to Atomic Energy Research Establishment School & College",
-  "welcomeText": "Watch our welcome video to get a glimpse of our vibrant campus, dedicated faculty, and the spirit of excellence that defines our institution.",
+  "facebook": "https://facebook.com",
+  "copyright": "© 2025 Atomic Energy Research Establishment School and College. All rights reserved.",
+  "instagram": "",
+  "metaTitle": "Atomic Energy Research Establishment School & College | Quality Education in Savar, Dhaka",
+  "shortName": "Atomic Energy Research Establishment",
+  "navigation": [
+    {
+      "id": "home",
+      "href": "/",
+      "label": "Home"
+    },
+    {
+      "id": "about",
+      "href": "/about",
+      "label": "About"
+    },
+    {
+      "id": "admission",
+      "href": "/admission",
+      "label": "Admission"
+    },
+    {
+      "id": "academic",
+      "href": "/academic",
+      "label": "Academic"
+    },
+    {
+      "id": "administration",
+      "href": "/administration",
+      "label": "Administration"
+    }
+  ],
   "topButtons": [
     {
       "id": "xi-admission",
-      "label": "XI Admission",
       "href": "/admission/xi",
+      "label": "XI Admission",
       "variant": "default"
     },
     {
       "id": "apply-now",
-      "label": "Apply Now",
       "href": "/apply",
+      "label": "Apply Now",
       "variant": "destructive"
     },
     {
       "id": "login",
-      "label": "Login",
       "href": "https://www.eximusedu.com/login/aere",
+      "label": "Login",
       "variant": "outline"
     }
   ],
-  "navigation": [
+  "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7291.886300616788!2d90.2793208345238!3d23.962450352952278!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755e7e7aac4bcfb%3A0x14aac02fd9af97bb!2s Atomic Energy Research Establishment%20School%20and%20College!5e0!3m2!1sen!2sbd!4v1769696879427!5m2!1sen!2sbd",
+  "welcomeText": "Watch our welcome video to get a glimpse of our vibrant campus, dedicated faculty, and the spirit of excellence that defines our institution.",
+  "welcomeTitle": "Welcome to Atomic Energy Research Establishment School & College",
+  "instituteName": "Atomic Energy Research Establishment School and College",
+  "importantLinks": [
     {
-      "id": "home",
-      "label": "Home",
-      "href": "/"
+      "href": "/curriculum",
+      "label": "জাতীয় শিক্ষাক্রম"
     },
     {
-      "id": "about",
-      "label": "About",
-      "href": "/about"
+      "href": "https://moedu.gov.bd",
+      "label": "শিক্ষা মন্ত্রণালয়"
     },
     {
-      "id": "admission",
-      "label": "Admission",
-      "href": "/admission"
+      "href": "https://dshe.gov.bd",
+      "label": "মাধ্যমিক ও উচ্চমাধ্যমিক অধিদপ্তর"
     },
     {
-      "id": "academic",
-      "label": "Academic",
-      "href": "/academic"
+      "href": "https://nctb.gov.bd",
+      "label": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড"
     },
     {
-      "id": "administration",
-      "label": "Administration",
-      "href": "/administration"
+      "href": "https://dshe.gov.bd",
+      "label": "মাধ্যমিক শিক্ষা অধিদপ্তর"
     }
   ],
   "quickLinksLeft": [
     {
-      "label": "ALL NOTICE",
-      "href": "/notices"
+      "href": "/notices",
+      "label": "ALL NOTICE"
     },
     {
-      "label": "PHOTO GALLERY",
-      "href": "/gallery/photos"
+      "href": "/gallery/photos",
+      "label": "PHOTO GALLERY"
     },
     {
-      "label": "VIDEO GALLERY",
-      "href": "/gallery/videos"
+      "href": "/gallery/videos",
+      "label": "VIDEO GALLERY"
     },
     {
-      "label": "GOVERNING BODY",
-      "href": "/about/governing-body"
+      "href": "/about/governing-body",
+      "label": "GOVERNING BODY"
     },
     {
-      "label": "FACULTY MEMBERS",
-      "href": "/about/faculty"
+      "href": "/about/faculty",
+      "label": "FACULTY MEMBERS"
     },
     {
-      "label": "EX PRINCIPALS",
-      "href": "/about/ex-principals"
+      "href": "/about/ex-principals",
+      "label": "EX PRINCIPALS"
     },
     {
-      "label": "RECORDED LECTURE",
-      "href": "/resources/lectures"
+      "href": "/resources/lectures",
+      "label": "RECORDED LECTURE"
     },
     {
-      "label": "COLLEGE RESULT",
-      "href": "/results"
+      "href": "/results",
+      "label": "COLLEGE RESULT"
     }
   ],
+  "metaDescription": "Welcome to Atomic Energy Research Establishment School and College - Established 1992. Excellence in Science-focused education with modern facilities. Located in Ashulia, Savar, Dhaka.",
   "quickLinksRight": [
     {
-      "label": "ACADEMIC CALENDAR",
-      "href": "/academic/calendar"
+      "href": "/academic/calendar",
+      "label": "ACADEMIC CALENDAR"
     },
     {
-      "label": "LIBRARY",
-      "href": "/facilities/library"
+      "href": "/facilities/library",
+      "label": "LIBRARY"
     },
     {
-      "label": "SYLLABUS",
-      "href": "/academic/syllabus"
+      "href": "/academic/syllabus",
+      "label": "SYLLABUS"
     },
     {
-      "label": "HOUSES",
-      "href": "/student-life/houses"
+      "href": "/student-life/houses",
+      "label": "HOUSES"
     },
     {
-      "label": "ACHIEVEMENTS",
-      "href": "/achievements"
+      "href": "/achievements",
+      "label": "ACHIEVEMENTS"
     },
     {
-      "label": "RULES & REGULATION",
-      "href": "/about/rules"
+      "href": "/about/rules",
+      "label": "RULES & REGULATION"
     },
     {
-      "label": "JOBS & VACANCIES",
-      "href": "/careers"
+      "href": "/careers",
+      "label": "JOBS & VACANCIES"
     },
     {
-      "label": "CONTACT US",
-      "href": "/contact"
-    }
-  ],
-  "importantLinks": [
-    {
-      "label": "জাতীয় শিক্ষাক্রম",
-      "href": "/curriculum"
-    },
-    {
-      "label": "শিক্ষা মন্ত্রণালয়",
-      "href": "https://moedu.gov.bd"
-    },
-    {
-      "label": "মাধ্যমিক ও উচ্চমাধ্যমিক অধিদপ্তর",
-      "href": "https://dshe.gov.bd"
-    },
-    {
-      "label": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড",
-      "href": "https://nctb.gov.bd"
-    },
-    {
-      "label": "মাধ্যমিক শিক্ষা অধিদপ্তর",
-      "href": "https://dshe.gov.bd"
+      "href": "/contact",
+      "label": "CONTACT US"
     }
   ],
   "footerQuickLinks": [
     {
-      "label": "About Us",
-      "href": "#"
+      "href": "#",
+      "label": "About Us"
     },
     {
-      "label": "Programs",
-      "href": "#"
+      "href": "#",
+      "label": "Programs"
     },
     {
-      "label": "Admissions",
-      "href": "#"
+      "href": "#",
+      "label": "Admissions"
     },
     {
-      "label": "News",
-      "href": "#"
-    }
-  ],
-  "footerResourceLinks": [
-    {
-      "label": "Student Portal",
-      "href": "#"
-    },
-    {
-      "label": "Library",
-      "href": "#"
-    },
-    {
-      "label": "Downloads",
-      "href": "#"
-    },
-    {
-      "label": "FAQ",
-      "href": "#"
+      "href": "#",
+      "label": "News"
     }
   ],
   "footerBottomLinks": [
     {
-      "label": "Privacy Policy",
-      "href": "#"
+      "href": "#",
+      "label": "Privacy Policy"
     },
     {
-      "label": "Terms of Service",
-      "href": "#"
+      "href": "#",
+      "label": "Terms of Service"
     },
     {
-      "label": "Cookie Policy",
-      "href": "#"
+      "href": "#",
+      "label": "Cookie Policy"
     }
   ],
-  "copyright": "© 2025 Atomic Energy Research Establishment School and College. All rights reserved."
+  "footerResourceLinks": [
+    {
+      "href": "#",
+      "label": "Student Portal"
+    },
+    {
+      "href": "#",
+      "label": "Library"
+    },
+    {
+      "href": "#",
+      "label": "Downloads"
+    },
+    {
+      "href": "#",
+      "label": "FAQ"
+    }
+  ],
+  "announcementShow": true,
+  "announcementTitle": "Admission Test Result 2027 Published",
+  "announcementText": "The admission test results for Class III to IX have been published. Selected candidates must complete admission between 6 and 8 December 2026. Waiting-list admission (Class VII and VIII) is on 9 December 2026.",
+  "announcementLinkLabel": "View Results",
+  "announcementLink": "/#admission-result"
 }

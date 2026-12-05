@@ -3,12 +3,13 @@
 import { useState } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { Bell, CalendarDays, ExternalLink, Images, LayoutDashboard, LogOut, Menu, Settings, Sparkles, Users, Video, X } from "lucide-react"
+import { Bell, CalendarDays, ExternalLink, Images, LayoutDashboard, LogOut, Menu, Settings, Sparkles, Trophy, Users, Video, X } from "lucide-react"
 import { logout } from "@/app/admin/actions"
 
 const links = [
   { href: "/admin", label: "Dashboard", icon: LayoutDashboard },
   { href: "/admin/notices", label: "Notices", icon: Bell },
+  { href: "/admin/results", label: "Results", icon: Trophy },
   { href: "/admin/events", label: "Events", icon: CalendarDays },
   { href: "/admin/gallery", label: "Photo Gallery", icon: Images },
   { href: "/admin/videos", label: "Videos", icon: Video },

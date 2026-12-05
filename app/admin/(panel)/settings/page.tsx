@@ -19,6 +19,23 @@ function links(name: string, label: string, help?: string): FieldDef {
 
 const sections: FormSection[] = [
   {
+    title: "Announcement popup",
+    description: "A message that pops up once when visitors open the home page. Editing the text shows it again to everyone.",
+    fields: [
+      { name: "announcementShow", label: "Show popup", type: "checkbox", placeholder: "Show the announcement popup" },
+      { name: "announcementTitle", label: "Title", type: "text" },
+      { name: "announcementText", label: "Message", type: "textarea", rows: 4 },
+      { name: "announcementLinkLabel", label: "Button text", type: "text", placeholder: "e.g. View Results" },
+      {
+        name: "announcementLink",
+        label: "Button link",
+        type: "text",
+        placeholder: "/#admission-result",
+        help: "Use /#admission-result for the results section, /#notices for the notice board, or any web address.",
+      },
+    ],
+  },
+  {
     title: "Institute",
     fields: [
       { name: "instituteName", label: "Institute name", type: "text" },
